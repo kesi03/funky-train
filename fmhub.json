@@ -1,0 +1,11 @@
+{
+  "what": "An 80s funk machine for VIBE FM: 34 original keyboard voices, eight synth drums, eight sixteen-step funk grooves and a patch-aware funk FX rack with wah, chorus, rotary, echo and gated reverb.",
+  "author": "Kester Simm",
+  "kinds": [
+    "groove"
+  ],
+  "cheat": "https://github.com/kesi03/funky-train/blob/master/funky-train.cheat.html",
+  "image": "docs/card.png",
+  "color": "#F5C518",
+  "sounds": "none - all synthesised: 34 keyboard voices, eight drum voices and eight grooves are generated in code, with no samples or SysEx"
+}
